@@ -49,10 +49,10 @@ A personal, no-nonsense collection of **essential utilities, post-format PC setu
   ```
 - **Safe-to-Remove Lists:** Curated package names for common Android OEMs without breaking core system stability.
 
-#### 3. 🎬 YouTube Vanced / ReVanced Patching & Setup
-> Resources and references for ad-free, background-play YouTube setups on Android.
-- **MicroG / GmsCore:** Required companion services for Google account sign-in on patched builds.
-- **ReVanced Manager & Patch Guides:** Step-by-step instructions for patching official APK builds cleanly and safely.
+#### 3. 🎬 YouTube Patching & Setup
+> Resources and references for ad-free, premium YouTube setups on Android.
+- **GmsCore:** Required component, basically works like Google Play Services but specifically for the patched YT app: https://github.com/MorpheApp/MicroG-RE
+- **Morphe Manager & Patch Guides:** morphe.software
 
 #### 4. 🧹 Deep Uninstaller & Junk Cleanup
 > Standard Windows uninstallers almost always leave behind orphaned folders, AppData caches, and leftover registry entries.
