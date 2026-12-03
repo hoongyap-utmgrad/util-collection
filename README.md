@@ -52,24 +52,12 @@ A personal, no-nonsense collection of **essential utilities, post-format PC setu
 #### 3. 🎬 YouTube Patching & Setup
 > Resources and references for ad-free, premium YouTube setups on Android.
 - **GmsCore:** Required component, basically works like Google Play Services but specifically for the patched YT app: https://github.com/MorpheApp/MicroG-RE
-- **Morphe Manager & Patch Guides:** morphe.software
+- **Morphe Manager & Patch Guides:** https://morphe.software
 
 #### 4. 🧹 Deep Uninstaller & Junk Cleanup
 > Standard Windows uninstallers almost always leave behind orphaned folders, AppData caches, and leftover registry entries.
 - **Forced Uninstallation & Leftover Scanners:** Tools (e.g., *Bulk Crap Uninstaller*, *Revo Uninstaller*, *Geek Uninstaller*) to wipe stubborn apps and their residual files.
 - **Temp, Cache & WinSxS Cleanup:** Scripts and built-in cleanup routines to reclaim disk space after major updates or software removals.
-
----
-
-### `>_` DIRECTORY STRUCTURE
-
-```text
-├── 01-fresh-pc-setup/       # Post-format installers, winget scripts & Windows tweaks
-├── 02-adb-debloat/          # ADB platform-tools setup, commands & OEM package lists
-├── 03-yt-revanced/          # MicroG, ReVanced Manager notes & patching guides
-├── 04-junk-cleanup/         # Deep uninstallers, registry cleaners & cache scripts
-└── README.md
-```
 
 ---
 
