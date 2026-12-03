@@ -3,9 +3,6 @@
 <!-- Header Cyberpunk Wave Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00f3ff&height=180&section=header&text=SYS.TOOLKIT&fontSize=55&fontColor=00f3ff&animation=fadeIn&fontAlignY=38&desc=FRESH%20PC%20SETUP%20%2F%2F%20ADB%20DEBLOAT%20%2F%2F%20SYSTEM%20CLEANUP&descSize=14&descAlignY=62&descColor=ff007f" width="100%" />
 
-<!-- Dynamic Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=00F3FF&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=65&lines=Curated+Utilities+%26+Scripts+for+Clean+Windows+%26+Android+Setups;Remove+OEM+Bloatware+via+ADB+%7C%7C+Deep+Uninstall+Cleanup+%7C%7C+ReVanced" alt="Typing SVG" />
-
 <br/>
 
 <!-- Status Badges -->
