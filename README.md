@@ -46,3 +46,55 @@ A personal, no-nonsense collection of **essential utilities, post-format PC setu
 
   # Uninstall bloatware for current user (safe & reversible via factory reset)
   adb shell pm uninstall -k --user 0 <package.name>
+  ```
+- **Safe-to-Remove Lists:** Curated package names for common Android OEMs without breaking core system stability.
+
+#### 3. 🎬 YouTube Vanced / ReVanced Patching & Setup
+> Resources and references for ad-free, background-play YouTube setups on Android.
+- **MicroG / GmsCore:** Required companion services for Google account sign-in on patched builds.
+- **ReVanced Manager & Patch Guides:** Step-by-step instructions for patching official APK builds cleanly and safely.
+
+#### 4. 🧹 Deep Uninstaller & Junk Cleanup
+> Standard Windows uninstallers almost always leave behind orphaned folders, AppData caches, and leftover registry entries.
+- **Forced Uninstallation & Leftover Scanners:** Tools (e.g., *Bulk Crap Uninstaller*, *Revo Uninstaller*, *Geek Uninstaller*) to wipe stubborn apps and their residual files.
+- **Temp, Cache & WinSxS Cleanup:** Scripts and built-in cleanup routines to reclaim disk space after major updates or software removals.
+
+---
+
+### `>_` DIRECTORY STRUCTURE
+
+```text
+├── 01-fresh-pc-setup/       # Post-format installers, winget scripts & Windows tweaks
+├── 02-adb-debloat/          # ADB platform-tools setup, commands & OEM package lists
+├── 03-yt-revanced/          # MicroG, ReVanced Manager notes & patching guides
+├── 04-junk-cleanup/         # Deep uninstallers, registry cleaners & cache scripts
+└── README.md
+```
+
+---
+
+### `>_` QUICK START
+
+1. **Clone or Download:**
+   ```bash
+   git clone https://github.com/hoongyap-utmgrad/<YOUR-REPO-NAME>.git
+   ```
+2. **Run With Admin / USB Debugging:**
+   - For **Windows system/cleanup scripts**, run PowerShell or Terminal as **Administrator**.
+   - For **ADB tools**, enable **Developer Options → USB Debugging** on your Android device and verify connection with `adb devices`.
+
+---
+
+### `>_` DISCLAIMER
+
+> ⚠️ **Use at your own discretion.** Removing critical system packages via ADB or modifying Windows registry entries can affect device stability if misused. Always verify package names before executing `pm uninstall` and create a Windows System Restore Point prior to running deep cleanup utilities.
+
+---
+
+<div align="center">
+
+Maintained by **[Chin HY (@hoongyap-utmgrad)](https://github.com/hoongyap-utmgrad)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f3ff,100:000000&height=100&section=footer" width="100%" />
+
+</div>
